@@ -91,7 +91,7 @@ Full-stack e-commerce application for online stationery shopping with authentica
 
 ## Connect With Me
 
-* LinkedIn: [https://linkedin.com/in/your-linkedin](https://linkedin.com/in/sayali-lagad-970519361)
+* LinkedIn: https://linkedin.com/in/sayali-lagad-970519361
 * LeetCode: [https://leetcode.com/your-profile](https://leetcode.com/u/sayali-06/)
 * GeeksforGeeks: [https://www.geeksforgeeks.org/user/your-profile](https://www.geeksforgeeks.org/profile/om_sai2804)
 * Email: [lagadsayali06@gmail.com](mailto:lagadsayali06@gmail.com)
