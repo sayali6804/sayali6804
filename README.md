@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Sayali Lagad
 
-### Software Engineer | Backend Developer | Cloud & AI Enthusiast
+### Software Engineer | Cloud & AI Enthusiast
 
 I am a B.E. Information Technology graduate from **Pune Institute of Computer Technology (PICT)** with a strong interest in **Software Engineering, Backend Development, Cloud Computing, Artificial Intelligence, Machine Learning, and DevOps**.
 
@@ -18,19 +18,11 @@ I am a B.E. Information Technology graduate from **Pune Institute of Computer Te
 
 **Languages**
 
-Java • Python • C++ • C • SQL • JavaScript
+C++ • Java • SQL
 
-**Backend**
+**Databases**
 
-Node.js • REST APIs • System Design
-
-**Frontend**
-
-React.js • HTML5 • CSS3 • Bootstrap
-
-**Cloud & DevOps**
-
-AWS • Microsoft Azure • Docker • Git • GitHub • Linux • CI/CD
+MySQL • PostgreSQL
 
 **Monitoring & Observability**
 
@@ -58,17 +50,21 @@ Scalable observability platform with real-time monitoring, anomaly detection, an
 
 ### VISTA – Multimodal AI Threat Detection
 
-Python • TensorFlow • OpenCV • Docker • AWS
+**Tech Stack:** TensorFlow • OpenCV • MongoDB • Docker • REST APIs
 
-AI-powered cybersecurity platform for phishing, deepfake, and voice spoofing detection.
+- Developed an AI-powered multimodal threat detection system to identify phishing emails, deepfake videos, and voice spoofing attacks.
+- Designed a scalable and modular architecture for processing multimodal inputs and generating a unified confidence score for real-time threat analysis.
+- Optimized system performance and processing efficiency for scalable, real-time cybersecurity applications.
 
 ---
 
 ### MealConnect
 
-React.js • Node.js • AWS
+**Tech Stack:** React.js • Node.js • Express.js • Chart.js • MongoDB • AWS
 
-Cloud-based platform connecting food donors with NGOs using intelligent matching and real-time communication.
+- Developed a cloud-based food donation platform connecting food donors with NGOs for efficient meal distribution.
+- Designed a real-time donation management system to automate request handling, improve coordination, and reduce food wastage.
+- Implemented an analytics dashboard to monitor operational metrics, donation trends, and platform performance.
 
 ---
 
