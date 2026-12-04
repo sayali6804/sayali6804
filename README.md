@@ -6,8 +6,6 @@ I am a B.E. Information Technology graduate from **Pune Institute of Computer Te
 
 * 🌱 Currently exploring Cloud, Distributed Systems, and AI-powered applications
 * 💻 Strong foundation in Data Structures & Algorithms
-* ☁️ AWS Certified Cloud Practitioner
-* ☁️ Microsoft Certified: Azure Fundamentals (AZ-900)
 * 🏆 Solved **785+ LeetCode** and **900+ GeeksforGeeks** problems
 * 📍 Pune, Maharashtra
 * 📫 Email: [lagadsayali06@gmail.com](mailto:lagadsayali06@gmail.com)
